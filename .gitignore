@@ -1,0 +1,51 @@
+# PHP/MySQL Development Environment
+.DS_Store
+.env
+*.log
+*.sql
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# OS Files
+Thumbs.db
+*.bak
+*.swp
+*.swo
+*~
+
+# Composer
+vendor/
+composer.lock
+
+# Node (if using frontend tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Sensitive Files
+config/database.php.local
+secrets.php
+.env.local
+
+# Session Files
+sessions/
+tmp/
+cache/
+
+# Backup Files
+*.backup
+*.bak
+old/
+archive/
+
+# Database Backups
+*.sql
+!schema.sql
+
+# Runtime
+.htaccess.local
