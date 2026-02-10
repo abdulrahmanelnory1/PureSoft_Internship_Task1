@@ -16,11 +16,10 @@ A dynamic blog platform designed with PHP and MySQL, featuring a sleek, user-fri
 ## Tech Stack
 
 - **Backend**: PHP 7.0+
-- **Database**: MySQL/MariaDB
+- **Database**: MySQL
 - **Frontend**: HTML5, CSS3, JavaScript
 - **Icons**: Font Awesome 6.4.0
 - **CSS Framework**: Bootstrap 5.3.0
-- **Architecture**: MVC-style with procedural PHP
 
 ## Requirements
 
